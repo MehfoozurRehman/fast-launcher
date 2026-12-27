@@ -15,8 +15,6 @@ import subprocess
 import sys
 import time
 
-import utils.transport
-import utils.session
 PKG = "com.example.android.apis"
 VSYNC_MS = 1000 / 90
 

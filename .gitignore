@@ -4,6 +4,7 @@ build/
 .gitignore
 node_modules
 
+.env
 
+.env*
 !.env.example
-config.bat
